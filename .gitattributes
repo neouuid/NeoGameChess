@@ -1,0 +1,26 @@
+# Normalize EOL for all files that Git considers text files.
+* text=auto eol=lf
+
+# Godot-specific file types
+*.gd text diff=gdscript
+*.tscn text diff=gdscript
+*.tres text
+*.godot text
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.svg binary
+*.ctex binary
+*.wav binary
+*.ogg binary
+*.mp3 binary
+*.import binary
+*.pck binary
+*.exe binary
+*.dll binary
+*.so binary
+*.dylib binary

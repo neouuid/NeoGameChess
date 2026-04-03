@@ -1,0 +1,72 @@
+# Godot 4+ specific ignores
+.godot/
+/addons/
+/android/
+
+# Imported assets
+.import/
+
+# Godot-specific temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# Exported executables and packages
+export/
+build/
+bin/
+*.exe
+*.pck
+*.zip
+*.x86
+*.x86_64
+*.dmg
+*.app
+*.apk
+*.aab
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE files
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+*.code-workspace
+.project
+.settings/
+*.swp
+*.swo
+*~
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Log files
+*.log
+logs/
+
+# Local configuration (contains secrets, API keys, etc.)
+local_config.cfg
+local_config.gd
+
+# Mono / C#
+.vs/
+obj/
+*.csproj.user
+*.sln.docstates
+.mono/
+
+# Logs
+game_log.txt

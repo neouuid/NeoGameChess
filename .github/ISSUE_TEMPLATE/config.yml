@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 提问和讨论
+    url: https://github.com/your-username/neo-chess/discussions
+    about: 如果有问题或想法，请到讨论区交流
+  - name: Godot 文档
+    url: https://docs.godotengine.org/
+    about: Godot 引擎官方文档

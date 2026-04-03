@@ -1,0 +1,211 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="国际象棋"
+config/description="一个完整的国际象棋游戏，支持人人对战和人机对战"
+config/features=PackedStringArray("4.6")
+config/icon="res://icon.svg"
+
+[autoload]
+
+[debug]
+
+gdscript/warnings/untyped_declaration=2
+gdscript/warnings/return_value_discarded=1
+gdscript/completion/autocomplete_additional_casts=true
+gdscript/types/safe_line=false
+
+[display]
+
+window/size/viewport_width=800
+window/size/viewport_height=900
+window/stretch/mode="canvas_items"
+window/size/min_width=480
+window/size/min_height=540
+window/resize_to_min_content=true
+
+[export]
+
+export_preset=""
+
+[gui]
+
+theme/default_font_size=20
+
+[physics]
+
+3d/physics_engine="Godot Physics 3D"
+
+[preset.0]
+
+name="Windows Desktop"
+platform="windows"
+runnable=true
+dedicated_server=false
+custom_features=""
+export_filter="all_resources"
+include_filter=""
+exclude_filter=""
+export_path="export/neo-chess.exe"
+encryption_include_filters=""
+encryption_exclude_filters=""
+encrypt_pck=false
+encrypt_directory=false
+custom_template/debug=""
+custom_template/release=""
+binary_format/embed_pck=true
+binary_format/architecture="x86_64"
+texture_format/bptc=true
+texture_format/s3tc=true
+texture_format/etc=false
+texture_format/etc2=false
+ssh_remote_deploy/enabled=false
+ssh_remote_deploy/host="192.168.1.100"
+ssh_remote_deploy/port="22"
+ssh_remote_deploy/extra_args_ssh=""
+ssh_remote_deploy/extra_args_scp=""
+ssh_remote_deploy/run_script="#!/usr/bin/env bash
+chmod +x \"{exe}\"
+Exec=\"{exe}\"
+echo \"$Exec\"
+\"$Exec\""
+ssh_remote_deploy/cleanup_script="#!/usr/bin/env bash
+kill -SIGTERM {pid} || true"
+codesign/enable=false
+codesign/timestamp=true
+codesign/timestamp_server_url=""
+codesign/digest_algorithm=1
+codesign/description=""
+codesign/custom_options=PackedStringArray()
+application/icon="res://icon.svg"
+application/console_wrapper_icon="res://icon.svg"
+application/file_version="1.0.0"
+application/product_version="1.0.0"
+application/company_name="NeoChess"
+application/product_name="国际象棋"
+application/file_description="一个完整的国际象棋游戏"
+application/copyright=""
+application/trademarks=""
+application/export_icon=true
+application/console=false
+display/size/viewport_width=800
+display/size/viewport_height=900
+display/size/resizable=true
+display/size/min_width=480
+display/size/min_height=540
+display/size/mode=2
+display/stretch/mode="canvas_items"
+display/stretch/aspect="keep"
+display/window/resize_to_min_content=true
+display/mouse_cursor/custom_image=""
+display/mouse_cursor/custom_image_hotspot=Vector2(0, 0)
+display/permission/popup_window=false
+linux/file_version=""
+linux/product_version=""
+linux/app_icon=""
+linux/export_icon=true
+linux/generic_name=""
+linux/comment=""
+linux/categories="Game;"
+linux/keywords=""
+linux/singleton=false
+linux/mime_types=""
+linux/registered_file_types=PackedStringArray()
+linux/startup_notification=true
+windows/file_version="1.0.0"
+windows/product_version="1.0.0"
+windows/app_icon="res://icon.svg"
+windows/console_wrapper_icon="res://icon.svg"
+windows/export_icon=true
+windows/company_name="NeoChess"
+windows/product_name="国际象棋"
+windows/file_description="一个完整的国际象棋游戏"
+windows/copyright=""
+windows/tasks=""
+windows/com_server=false
+macos/app_icon=""
+macos/export_icon=true
+macos/native_menu=true
+macos/disable_tablet_event=false
+macos/force_native_input_method=true
+bundle_identifier="com.neochess.chess"
+bundle_version="1.0.0"
+signing/apple_team_id=""
+signing/macos_certificate=""
+signing/macos_certificate_name=""
+signing/macos_custom_provisioning_profile=""
+.gitignoresigning/macos_entitlements=""
+.gitignoresigning/macos_hardened_runtime=false
+signing/macos_notarization=false
+signing/apple_notary_email=""
+signing/apple_notary_password=""
+signing/apple_notary_team_id=""
+signing/custom_timestamp_url=""
+
+[preset.0.options]
+
+custom_template/debug=""
+custom_template/release=""
+debug/export_console_script=1
+binary_format/embed_pck=true
+binary_format/architecture="x86_64"
+codesign/enable=false
+codesign/timestamp=true
+codesign/timestamp_server_url=""
+codesign/digest_algorithm=1
+codesign/description=""
+codesign/custom_options=PackedStringArray()
+application/icon="res://icon.svg"
+application/console_wrapper_icon="res://icon.svg"
+application/file_version="1.0.0"
+application/product_version="1.0.0"
+application/company_name="NeoChess"
+application/product_name="国际象棋"
+application/file_description="一个完整的国际象棋游戏"
+application/copyright=""
+application/trademarks=""
+application/export_icon=true
+application/console=false
+display/size/viewport_width=800
+display/size/viewport_height=900
+display/size/resizable=true
+display/size/min_width=480
+display/size/min_height=540
+display/size/mode=2
+display/stretch/mode="canvas_items"
+display/stretch/aspect="keep"
+display/window/resize_to_min_content=true
+display/mouse_cursor/custom_image=""
+display/mouse_cursor/custom_image_hotspot=Vector2(0, 0)
+display/permission/popup_window=false
+texture_format/bptc=true
+texture_format/s3tc=true
+texture_format/etc=false
+texture_format/etc2=false
+ssh_remote_deploy/enabled=false
+ssh_remote_deploy/host="192.168.1.100"
+ssh_remote_deploy/port="22"
+ssh_remote_deploy/extra_args_ssh=""
+ssh_remote_deploy/extra_args_scp=""
+ssh_remote_deploy/run_script="#!/usr/bin/env bash
+chmod +x \"{exe}\"
+Exec=\"{exe}\"
+echo \"$Exec\"
+\"$Exec\""
+ssh_remote_deploy/cleanup_script="#!/usr/bin/env bash
+kill -SIGTERM {pid} || true"
+
+[rendering]
+
+rendering_device/driver.windows="d3d12"
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
